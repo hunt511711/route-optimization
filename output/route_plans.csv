@@ -1,0 +1,424 @@
+plan,day,route_id,stop_seq,store_id,route_miles,route_hours,route_cube
+Current,Mon,C-Mon-01,1,S0061,280.2,10.39,3160
+Current,Mon,C-Mon-01,2,S0055,280.2,10.39,3160
+Current,Mon,C-Mon-01,3,S0077,280.2,10.39,3160
+Current,Mon,C-Mon-01,4,S0076,280.2,10.39,3160
+Current,Mon,C-Mon-02,1,S0127,284.9,10.33,2743
+Current,Mon,C-Mon-02,2,S0132,284.9,10.33,2743
+Current,Mon,C-Mon-02,3,S0122,284.9,10.33,2743
+Current,Mon,C-Mon-02,4,S0008,284.9,10.33,2743
+Current,Mon,C-Mon-02,5,S0007,284.9,10.33,2743
+Current,Mon,C-Mon-03,1,S0072,258.4,8.96,2222
+Current,Mon,C-Mon-03,2,S0066,258.4,8.96,2222
+Current,Mon,C-Mon-03,3,S0047,258.4,8.96,2222
+Current,Mon,C-Mon-03,4,S0049,258.4,8.96,2222
+Current,Mon,C-Mon-04,1,S0095,300.9,10.08,2392
+Current,Mon,C-Mon-04,2,S0094,300.9,10.08,2392
+Current,Mon,C-Mon-04,3,S0099,300.9,10.08,2392
+Current,Mon,C-Mon-04,4,S0103,300.9,10.08,2392
+Current,Mon,C-Mon-05,1,S0110,173.7,8.35,2990
+Current,Mon,C-Mon-05,2,S0101,173.7,8.35,2990
+Current,Mon,C-Mon-05,3,S0042,173.7,8.35,2990
+Current,Mon,C-Mon-05,4,S0033,173.7,8.35,2990
+Current,Mon,C-Mon-05,5,S0028,173.7,8.35,2990
+Current,Mon,C-Mon-05,6,S0034,173.7,8.35,2990
+Current,Mon,C-Mon-06,1,S0036,285.3,10.89,3051
+Current,Mon,C-Mon-06,2,S0019,285.3,10.89,3051
+Current,Mon,C-Mon-06,3,S0018,285.3,10.89,3051
+Current,Mon,C-Mon-06,4,S0115,285.3,10.89,3051
+Current,Mon,C-Mon-06,5,S0080,285.3,10.89,3051
+Current,Mon,C-Mon-06,6,S0084,285.3,10.89,3051
+Current,Tue,C-Tue-01,1,S0057,286.4,10.08,2719
+Current,Tue,C-Tue-01,2,S0063,286.4,10.08,2719
+Current,Tue,C-Tue-01,3,S0058,286.4,10.08,2719
+Current,Tue,C-Tue-01,4,S0083,286.4,10.08,2719
+Current,Tue,C-Tue-02,1,S0130,228.4,9.0,2920
+Current,Tue,C-Tue-02,2,S0126,228.4,9.0,2920
+Current,Tue,C-Tue-02,3,S0013,228.4,9.0,2920
+Current,Tue,C-Tue-02,4,S0005,228.4,9.0,2920
+Current,Tue,C-Tue-03,1,S0070,361.0,10.98,1956
+Current,Tue,C-Tue-03,2,S0069,361.0,10.98,1956
+Current,Tue,C-Tue-03,3,S0075,361.0,10.98,1956
+Current,Tue,C-Tue-03,4,S0141,361.0,10.98,1956
+Current,Tue,C-Tue-04,1,S0050,302.1,10.78,3065
+Current,Tue,C-Tue-04,2,S0117,302.1,10.78,3065
+Current,Tue,C-Tue-04,3,S0092,302.1,10.78,3065
+Current,Tue,C-Tue-04,4,S0089,302.1,10.78,3065
+Current,Tue,C-Tue-05,1,S0091,284.5,10.09,2766
+Current,Tue,C-Tue-05,2,S0107,284.5,10.09,2766
+Current,Tue,C-Tue-05,3,S0105,284.5,10.09,2766
+Current,Tue,C-Tue-05,4,S0108,284.5,10.09,2766
+Current,Tue,C-Tue-06,1,S0106,168.1,7.55,2818
+Current,Tue,C-Tue-06,2,S0035,168.1,7.55,2818
+Current,Tue,C-Tue-06,3,S0045,168.1,7.55,2818
+Current,Tue,C-Tue-06,4,S0039,168.1,7.55,2818
+Current,Tue,C-Tue-07,1,S0024,270.6,9.54,2527
+Current,Tue,C-Tue-07,2,S0020,270.6,9.54,2527
+Current,Tue,C-Tue-07,3,S0032,270.6,9.54,2527
+Current,Tue,C-Tue-07,4,S0026,270.6,9.54,2527
+Current,Tue,C-Tue-08,1,S0029,239.0,9.04,2983
+Current,Tue,C-Tue-08,2,S0017,239.0,9.04,2983
+Current,Tue,C-Tue-08,3,S0112,239.0,9.04,2983
+Current,Tue,C-Tue-09,1,S0113,123.7,4.24,992
+Current,Tue,C-Tue-09,2,S0079,123.7,4.24,992
+Current,Wed,C-Wed-01,1,S0078,296.6,10.57,3233
+Current,Wed,C-Wed-01,2,S0134,296.6,10.57,3233
+Current,Wed,C-Wed-01,3,S0011,296.6,10.57,3233
+Current,Wed,C-Wed-02,1,S0010,259.7,7.16,889
+Current,Wed,C-Wed-02,2,S0002,259.7,7.16,889
+Current,Wed,C-Wed-03,1,S0138,280.6,10.61,3376
+Current,Wed,C-Wed-03,2,S0139,280.6,10.61,3376
+Current,Wed,C-Wed-03,3,S0053,280.6,10.61,3376
+Current,Wed,C-Wed-03,4,S0051,280.6,10.61,3376
+Current,Wed,C-Wed-04,1,S0120,308.7,10.5,2895
+Current,Wed,C-Wed-04,2,S0096,308.7,10.5,2895
+Current,Wed,C-Wed-04,3,S0088,308.7,10.5,2895
+Current,Wed,C-Wed-05,1,S0085,332.8,10.04,1644
+Current,Wed,C-Wed-05,2,S0102,332.8,10.04,1644
+Current,Wed,C-Wed-05,3,S0044,332.8,10.04,1644
+Current,Wed,C-Wed-05,4,S0030,332.8,10.04,1644
+Current,Wed,C-Wed-06,1,S0022,151.5,6.38,2260
+Current,Wed,C-Wed-06,2,S0014,151.5,6.38,2260
+Current,Wed,C-Wed-06,3,S0021,151.5,6.38,2260
+Current,Thu,C-Thu-01,1,S0056,288.5,9.45,2285
+Current,Thu,C-Thu-01,2,S0060,288.5,9.45,2285
+Current,Thu,C-Thu-01,3,S0059,288.5,9.45,2285
+Current,Thu,C-Thu-02,1,S0123,288.6,10.55,2888
+Current,Thu,C-Thu-02,2,S0133,288.6,10.55,2888
+Current,Thu,C-Thu-02,3,S0001,288.6,10.55,2888
+Current,Thu,C-Thu-02,4,S0135,288.6,10.55,2888
+Current,Thu,C-Thu-02,5,S0074,288.6,10.55,2888
+Current,Thu,C-Thu-03,1,S0064,237.4,8.17,1896
+Current,Thu,C-Thu-03,2,S0067,237.4,8.17,1896
+Current,Thu,C-Thu-03,3,S0071,237.4,8.17,1896
+Current,Thu,C-Thu-03,4,S0073,237.4,8.17,1896
+Current,Thu,C-Thu-04,1,S0140,321.4,9.68,1791
+Current,Thu,C-Thu-04,2,S0119,321.4,9.68,1791
+Current,Thu,C-Thu-04,3,S0118,321.4,9.68,1791
+Current,Thu,C-Thu-05,1,S0097,327.8,10.97,2689
+Current,Thu,C-Thu-05,2,S0100,327.8,10.97,2689
+Current,Thu,C-Thu-05,3,S0043,327.8,10.97,2689
+Current,Thu,C-Thu-05,4,S0037,327.8,10.97,2689
+Current,Thu,C-Thu-06,1,S0041,221.2,8.46,2544
+Current,Thu,C-Thu-06,2,S0038,221.2,8.46,2544
+Current,Thu,C-Thu-06,3,S0023,221.2,8.46,2544
+Current,Thu,C-Thu-06,4,S0111,221.2,8.46,2544
+Current,Fri,C-Fri-01,1,S0062,328.8,10.54,2486
+Current,Fri,C-Fri-01,2,S0121,328.8,10.54,2486
+Current,Fri,C-Fri-01,3,S0125,328.8,10.54,2486
+Current,Fri,C-Fri-02,1,S0131,276.8,10.03,2629
+Current,Fri,C-Fri-02,2,S0128,276.8,10.03,2629
+Current,Fri,C-Fri-02,3,S0012,276.8,10.03,2629
+Current,Fri,C-Fri-02,4,S0124,276.8,10.03,2629
+Current,Fri,C-Fri-02,5,S0136,276.8,10.03,2629
+Current,Fri,C-Fri-03,1,S0004,322.8,10.79,2370
+Current,Fri,C-Fri-03,2,S0065,322.8,10.79,2370
+Current,Fri,C-Fri-03,3,S0129,322.8,10.79,2370
+Current,Fri,C-Fri-03,4,S0003,322.8,10.79,2370
+Current,Fri,C-Fri-03,5,S0009,322.8,10.79,2370
+Current,Fri,C-Fri-04,1,S0006,380.0,10.44,1248
+Current,Fri,C-Fri-04,2,S0068,380.0,10.44,1248
+Current,Fri,C-Fri-04,3,S0137,380.0,10.44,1248
+Current,Fri,C-Fri-05,1,S0052,257.3,9.78,3064
+Current,Fri,C-Fri-05,2,S0048,257.3,9.78,3064
+Current,Fri,C-Fri-05,3,S0054,257.3,9.78,3064
+Current,Fri,C-Fri-05,4,S0116,257.3,9.78,3064
+Current,Fri,C-Fri-06,1,S0087,305.2,10.99,2956
+Current,Fri,C-Fri-06,2,S0086,305.2,10.99,2956
+Current,Fri,C-Fri-06,3,S0098,305.2,10.99,2956
+Current,Fri,C-Fri-06,4,S0090,305.2,10.99,2956
+Current,Fri,C-Fri-06,5,S0093,305.2,10.99,2956
+Current,Fri,C-Fri-07,1,S0109,262.8,10.27,2930
+Current,Fri,C-Fri-07,2,S0104,262.8,10.27,2930
+Current,Fri,C-Fri-07,3,S0040,262.8,10.27,2930
+Current,Fri,C-Fri-07,4,S0027,262.8,10.27,2930
+Current,Fri,C-Fri-07,5,S0046,262.8,10.27,2930
+Current,Fri,C-Fri-07,6,S0025,262.8,10.27,2930
+Current,Fri,C-Fri-08,1,S0031,249.2,10.31,3270
+Current,Fri,C-Fri-08,2,S0015,249.2,10.31,3270
+Current,Fri,C-Fri-08,3,S0016,249.2,10.31,3270
+Current,Fri,C-Fri-08,4,S0114,249.2,10.31,3270
+Current,Fri,C-Fri-08,5,S0082,249.2,10.31,3270
+Current,Fri,C-Fri-08,6,S0081,249.2,10.31,3270
+"A: re-route, keep days",Mon,A-Mon-01,1,S0066,265.7,10.31,3154
+"A: re-route, keep days",Mon,A-Mon-01,2,S0072,265.7,10.31,3154
+"A: re-route, keep days",Mon,A-Mon-01,3,S0007,265.7,10.31,3154
+"A: re-route, keep days",Mon,A-Mon-01,4,S0008,265.7,10.31,3154
+"A: re-route, keep days",Mon,A-Mon-01,5,S0122,265.7,10.31,3154
+"A: re-route, keep days",Mon,A-Mon-02,1,S0018,155.8,8.11,3147
+"A: re-route, keep days",Mon,A-Mon-02,2,S0033,155.8,8.11,3147
+"A: re-route, keep days",Mon,A-Mon-02,3,S0042,155.8,8.11,3147
+"A: re-route, keep days",Mon,A-Mon-02,4,S0028,155.8,8.11,3147
+"A: re-route, keep days",Mon,A-Mon-02,5,S0036,155.8,8.11,3147
+"A: re-route, keep days",Mon,A-Mon-02,6,S0034,155.8,8.11,3147
+"A: re-route, keep days",Mon,A-Mon-03,1,S0019,166.0,7.33,2641
+"A: re-route, keep days",Mon,A-Mon-03,2,S0101,166.0,7.33,2641
+"A: re-route, keep days",Mon,A-Mon-03,3,S0110,166.0,7.33,2641
+"A: re-route, keep days",Mon,A-Mon-03,4,S0103,166.0,7.33,2641
+"A: re-route, keep days",Mon,A-Mon-04,1,S0047,313.1,10.69,2478
+"A: re-route, keep days",Mon,A-Mon-04,2,S0049,313.1,10.69,2478
+"A: re-route, keep days",Mon,A-Mon-04,3,S0095,313.1,10.69,2478
+"A: re-route, keep days",Mon,A-Mon-04,4,S0094,313.1,10.69,2478
+"A: re-route, keep days",Mon,A-Mon-04,5,S0099,313.1,10.69,2478
+"A: re-route, keep days",Mon,A-Mon-05,1,S0132,173.8,7.18,2323
+"A: re-route, keep days",Mon,A-Mon-05,2,S0127,173.8,7.18,2323
+"A: re-route, keep days",Mon,A-Mon-05,3,S0076,173.8,7.18,2323
+"A: re-route, keep days",Mon,A-Mon-05,4,S0080,173.8,7.18,2323
+"A: re-route, keep days",Mon,A-Mon-06,1,S0084,304.7,10.84,2815
+"A: re-route, keep days",Mon,A-Mon-06,2,S0115,304.7,10.84,2815
+"A: re-route, keep days",Mon,A-Mon-06,3,S0061,304.7,10.84,2815
+"A: re-route, keep days",Mon,A-Mon-06,4,S0055,304.7,10.84,2815
+"A: re-route, keep days",Mon,A-Mon-06,5,S0077,304.7,10.84,2815
+"A: re-route, keep days",Tue,A-Tue-01,1,S0013,265.7,10.13,3230
+"A: re-route, keep days",Tue,A-Tue-01,2,S0005,265.7,10.13,3230
+"A: re-route, keep days",Tue,A-Tue-01,3,S0069,265.7,10.13,3230
+"A: re-route, keep days",Tue,A-Tue-01,4,S0075,265.7,10.13,3230
+"A: re-route, keep days",Tue,A-Tue-02,1,S0017,82.4,3.49,1405
+"A: re-route, keep days",Tue,A-Tue-03,1,S0020,139.1,6.29,2446
+"A: re-route, keep days",Tue,A-Tue-03,2,S0039,139.1,6.29,2446
+"A: re-route, keep days",Tue,A-Tue-03,3,S0108,139.1,6.29,2446
+"A: re-route, keep days",Tue,A-Tue-04,1,S0029,181.3,8.32,3040
+"A: re-route, keep days",Tue,A-Tue-04,2,S0026,181.3,8.32,3040
+"A: re-route, keep days",Tue,A-Tue-04,3,S0032,181.3,8.32,3040
+"A: re-route, keep days",Tue,A-Tue-04,4,S0024,181.3,8.32,3040
+"A: re-route, keep days",Tue,A-Tue-04,5,S0045,181.3,8.32,3040
+"A: re-route, keep days",Tue,A-Tue-05,1,S0050,306.0,8.85,1297
+"A: re-route, keep days",Tue,A-Tue-05,2,S0117,306.0,8.85,1297
+"A: re-route, keep days",Tue,A-Tue-05,3,S0141,306.0,8.85,1297
+"A: re-route, keep days",Tue,A-Tue-06,1,S0079,285.4,10.75,3154
+"A: re-route, keep days",Tue,A-Tue-06,2,S0057,285.4,10.75,3154
+"A: re-route, keep days",Tue,A-Tue-06,3,S0058,285.4,10.75,3154
+"A: re-route, keep days",Tue,A-Tue-06,4,S0063,285.4,10.75,3154
+"A: re-route, keep days",Tue,A-Tue-06,5,S0083,285.4,10.75,3154
+"A: re-route, keep days",Tue,A-Tue-07,1,S0112,284.5,9.92,2350
+"A: re-route, keep days",Tue,A-Tue-07,2,S0113,284.5,9.92,2350
+"A: re-route, keep days",Tue,A-Tue-07,3,S0130,284.5,9.92,2350
+"A: re-route, keep days",Tue,A-Tue-07,4,S0126,284.5,9.92,2350
+"A: re-route, keep days",Tue,A-Tue-07,5,S0070,284.5,9.92,2350
+"A: re-route, keep days",Tue,A-Tue-08,1,S0091,267.8,9.41,2712
+"A: re-route, keep days",Tue,A-Tue-08,2,S0089,267.8,9.41,2712
+"A: re-route, keep days",Tue,A-Tue-08,3,S0092,267.8,9.41,2712
+"A: re-route, keep days",Tue,A-Tue-09,1,S0105,173.1,7.96,3112
+"A: re-route, keep days",Tue,A-Tue-09,2,S0107,173.1,7.96,3112
+"A: re-route, keep days",Tue,A-Tue-09,3,S0106,173.1,7.96,3112
+"A: re-route, keep days",Tue,A-Tue-09,4,S0035,173.1,7.96,3112
+"A: re-route, keep days",Wed,A-Wed-01,1,S0002,303.0,10.44,2705
+"A: re-route, keep days",Wed,A-Wed-01,2,S0010,303.0,10.44,2705
+"A: re-route, keep days",Wed,A-Wed-01,3,S0011,303.0,10.44,2705
+"A: re-route, keep days",Wed,A-Wed-01,4,S0078,303.0,10.44,2705
+"A: re-route, keep days",Wed,A-Wed-02,1,S0014,172.9,7.62,2533
+"A: re-route, keep days",Wed,A-Wed-02,2,S0022,172.9,7.62,2533
+"A: re-route, keep days",Wed,A-Wed-02,3,S0030,172.9,7.62,2533
+"A: re-route, keep days",Wed,A-Wed-02,4,S0102,172.9,7.62,2533
+"A: re-route, keep days",Wed,A-Wed-02,5,S0044,172.9,7.62,2533
+"A: re-route, keep days",Wed,A-Wed-03,1,S0021,295.3,10.1,2784
+"A: re-route, keep days",Wed,A-Wed-03,2,S0120,295.3,10.1,2784
+"A: re-route, keep days",Wed,A-Wed-03,3,S0051,295.3,10.1,2784
+"A: re-route, keep days",Wed,A-Wed-04,1,S0053,274.5,9.84,2993
+"A: re-route, keep days",Wed,A-Wed-04,2,S0139,274.5,9.84,2993
+"A: re-route, keep days",Wed,A-Wed-04,3,S0138,274.5,9.84,2993
+"A: re-route, keep days",Wed,A-Wed-05,1,S0085,276.4,8.76,1865
+"A: re-route, keep days",Wed,A-Wed-05,2,S0088,276.4,8.76,1865
+"A: re-route, keep days",Wed,A-Wed-05,3,S0096,276.4,8.76,1865
+"A: re-route, keep days",Wed,A-Wed-06,1,S0134,170.0,5.44,1417
+"A: re-route, keep days",Thu,A-Thu-01,1,S0023,173.3,8.13,3284
+"A: re-route, keep days",Thu,A-Thu-01,2,S0043,173.3,8.13,3284
+"A: re-route, keep days",Thu,A-Thu-01,3,S0037,173.3,8.13,3284
+"A: re-route, keep days",Thu,A-Thu-01,4,S0041,173.3,8.13,3284
+"A: re-route, keep days",Thu,A-Thu-02,1,S0038,94.4,3.25,898
+"A: re-route, keep days",Thu,A-Thu-03,1,S0059,295.4,10.35,2782
+"A: re-route, keep days",Thu,A-Thu-03,2,S0060,295.4,10.35,2782
+"A: re-route, keep days",Thu,A-Thu-03,3,S0056,295.4,10.35,2782
+"A: re-route, keep days",Thu,A-Thu-03,4,S0111,295.4,10.35,2782
+"A: re-route, keep days",Thu,A-Thu-04,1,S0073,275.3,10.83,3217
+"A: re-route, keep days",Thu,A-Thu-04,2,S0067,275.3,10.83,3217
+"A: re-route, keep days",Thu,A-Thu-04,3,S0071,275.3,10.83,3217
+"A: re-route, keep days",Thu,A-Thu-04,4,S0001,275.3,10.83,3217
+"A: re-route, keep days",Thu,A-Thu-04,5,S0064,275.3,10.83,3217
+"A: re-route, keep days",Thu,A-Thu-04,6,S0074,275.3,10.83,3217
+"A: re-route, keep days",Thu,A-Thu-05,1,S0119,343.9,10.26,1620
+"A: re-route, keep days",Thu,A-Thu-05,2,S0118,343.9,10.26,1620
+"A: re-route, keep days",Thu,A-Thu-05,3,S0097,343.9,10.26,1620
+"A: re-route, keep days",Thu,A-Thu-05,4,S0100,343.9,10.26,1620
+"A: re-route, keep days",Thu,A-Thu-06,1,S0123,323.7,10.48,2292
+"A: re-route, keep days",Thu,A-Thu-06,2,S0133,323.7,10.48,2292
+"A: re-route, keep days",Thu,A-Thu-06,3,S0135,323.7,10.48,2292
+"A: re-route, keep days",Thu,A-Thu-06,4,S0140,323.7,10.48,2292
+"A: re-route, keep days",Fri,A-Fri-01,1,S0012,273.3,10.77,3198
+"A: re-route, keep days",Fri,A-Fri-01,2,S0009,273.3,10.77,3198
+"A: re-route, keep days",Fri,A-Fri-01,3,S0003,273.3,10.77,3198
+"A: re-route, keep days",Fri,A-Fri-01,4,S0006,273.3,10.77,3198
+"A: re-route, keep days",Fri,A-Fri-01,5,S0004,273.3,10.77,3198
+"A: re-route, keep days",Fri,A-Fri-01,6,S0129,273.3,10.77,3198
+"A: re-route, keep days",Fri,A-Fri-02,1,S0015,191.8,8.4,3138
+"A: re-route, keep days",Fri,A-Fri-02,2,S0025,191.8,8.4,3138
+"A: re-route, keep days",Fri,A-Fri-02,3,S0046,191.8,8.4,3138
+"A: re-route, keep days",Fri,A-Fri-02,4,S0054,191.8,8.4,3138
+"A: re-route, keep days",Fri,A-Fri-03,1,S0040,261.5,9.89,2579
+"A: re-route, keep days",Fri,A-Fri-03,2,S0109,261.5,9.89,2579
+"A: re-route, keep days",Fri,A-Fri-03,3,S0104,261.5,9.89,2579
+"A: re-route, keep days",Fri,A-Fri-03,4,S0027,261.5,9.89,2579
+"A: re-route, keep days",Fri,A-Fri-03,5,S0031,261.5,9.89,2579
+"A: re-route, keep days",Fri,A-Fri-03,6,S0016,261.5,9.89,2579
+"A: re-route, keep days",Fri,A-Fri-04,1,S0048,337.7,10.53,2026
+"A: re-route, keep days",Fri,A-Fri-04,2,S0052,337.7,10.53,2026
+"A: re-route, keep days",Fri,A-Fri-04,3,S0137,337.7,10.53,2026
+"A: re-route, keep days",Fri,A-Fri-04,4,S0116,337.7,10.53,2026
+"A: re-route, keep days",Fri,A-Fri-05,1,S0062,328.5,10.31,2011
+"A: re-route, keep days",Fri,A-Fri-05,2,S0121,328.5,10.31,2011
+"A: re-route, keep days",Fri,A-Fri-05,3,S0124,328.5,10.31,2011
+"A: re-route, keep days",Fri,A-Fri-05,4,S0128,328.5,10.31,2011
+"A: re-route, keep days",Fri,A-Fri-06,1,S0082,90.6,4.43,1663
+"A: re-route, keep days",Fri,A-Fri-06,2,S0114,90.6,4.43,1663
+"A: re-route, keep days",Fri,A-Fri-06,3,S0081,90.6,4.43,1663
+"A: re-route, keep days",Fri,A-Fri-07,1,S0086,287.0,10.58,2956
+"A: re-route, keep days",Fri,A-Fri-07,2,S0087,287.0,10.58,2956
+"A: re-route, keep days",Fri,A-Fri-07,3,S0093,287.0,10.58,2956
+"A: re-route, keep days",Fri,A-Fri-07,4,S0090,287.0,10.58,2956
+"A: re-route, keep days",Fri,A-Fri-07,5,S0098,287.0,10.58,2956
+"A: re-route, keep days",Fri,A-Fri-08,1,S0068,216.7,9.45,3382
+"A: re-route, keep days",Fri,A-Fri-08,2,S0065,216.7,9.45,3382
+"A: re-route, keep days",Fri,A-Fri-08,3,S0136,216.7,9.45,3382
+"A: re-route, keep days",Fri,A-Fri-08,4,S0125,216.7,9.45,3382
+"A: re-route, keep days",Fri,A-Fri-08,5,S0131,216.7,9.45,3382
+B: re-route and re-balance days,Mon,B-Mon-01,1,S0018,108.9,5.99,2566
+B: re-route and re-balance days,Mon,B-Mon-01,2,S0014,108.9,5.99,2566
+B: re-route and re-balance days,Mon,B-Mon-01,3,S0015,108.9,5.99,2566
+B: re-route and re-balance days,Mon,B-Mon-01,4,S0019,108.9,5.99,2566
+B: re-route and re-balance days,Mon,B-Mon-02,1,S0034,148.6,7.94,3386
+B: re-route and re-balance days,Mon,B-Mon-02,2,S0036,148.6,7.94,3386
+B: re-route and re-balance days,Mon,B-Mon-02,3,S0037,148.6,7.94,3386
+B: re-route and re-balance days,Mon,B-Mon-02,4,S0044,148.6,7.94,3386
+B: re-route and re-balance days,Mon,B-Mon-02,5,S0105,148.6,7.94,3386
+B: re-route and re-balance days,Mon,B-Mon-03,1,S0033,157.8,7.91,3148
+B: re-route and re-balance days,Mon,B-Mon-03,2,S0042,157.8,7.91,3148
+B: re-route and re-balance days,Mon,B-Mon-03,3,S0045,157.8,7.91,3148
+B: re-route and re-balance days,Mon,B-Mon-03,4,S0035,157.8,7.91,3148
+B: re-route and re-balance days,Mon,B-Mon-03,5,S0040,157.8,7.91,3148
+B: re-route and re-balance days,Mon,B-Mon-04,1,S0066,245.3,10.43,3229
+B: re-route and re-balance days,Mon,B-Mon-04,2,S0072,245.3,10.43,3229
+B: re-route and re-balance days,Mon,B-Mon-04,3,S0075,245.3,10.43,3229
+B: re-route and re-balance days,Mon,B-Mon-04,4,S0071,245.3,10.43,3229
+B: re-route and re-balance days,Mon,B-Mon-04,5,S0069,245.3,10.43,3229
+B: re-route and re-balance days,Mon,B-Mon-04,6,S0068,245.3,10.43,3229
+B: re-route and re-balance days,Mon,B-Mon-04,7,S0073,245.3,10.43,3229
+B: re-route and re-balance days,Mon,B-Mon-05,1,S0101,181.6,8.88,3348
+B: re-route and re-balance days,Mon,B-Mon-05,2,S0110,181.6,8.88,3348
+B: re-route and re-balance days,Mon,B-Mon-05,3,S0106,181.6,8.88,3348
+B: re-route and re-balance days,Mon,B-Mon-05,4,S0104,181.6,8.88,3348
+B: re-route and re-balance days,Mon,B-Mon-05,5,S0100,181.6,8.88,3348
+B: re-route and re-balance days,Mon,B-Mon-05,6,S0107,181.6,8.88,3348
+B: re-route and re-balance days,Mon,B-Mon-06,1,S0122,154.9,8.01,3316
+B: re-route and re-balance days,Mon,B-Mon-06,2,S0131,154.9,8.01,3316
+B: re-route and re-balance days,Mon,B-Mon-06,3,S0121,154.9,8.01,3316
+B: re-route and re-balance days,Mon,B-Mon-06,4,S0123,154.9,8.01,3316
+B: re-route and re-balance days,Mon,B-Mon-06,5,S0127,154.9,8.01,3316
+B: re-route and re-balance days,Tue,B-Tue-01,1,S0030,210.1,9.61,3194
+B: re-route and re-balance days,Tue,B-Tue-01,2,S0032,210.1,9.61,3194
+B: re-route and re-balance days,Tue,B-Tue-01,3,S0024,210.1,9.61,3194
+B: re-route and re-balance days,Tue,B-Tue-01,4,S0027,210.1,9.61,3194
+B: re-route and re-balance days,Tue,B-Tue-01,5,S0031,210.1,9.61,3194
+B: re-route and re-balance days,Tue,B-Tue-01,6,S0023,210.1,9.61,3194
+B: re-route and re-balance days,Tue,B-Tue-01,7,S0026,210.1,9.61,3194
+B: re-route and re-balance days,Tue,B-Tue-02,1,S0057,296.3,10.99,2905
+B: re-route and re-balance days,Tue,B-Tue-02,2,S0056,296.3,10.99,2905
+B: re-route and re-balance days,Tue,B-Tue-02,3,S0061,296.3,10.99,2905
+B: re-route and re-balance days,Tue,B-Tue-02,4,S0062,296.3,10.99,2905
+B: re-route and re-balance days,Tue,B-Tue-02,5,S0058,296.3,10.99,2905
+B: re-route and re-balance days,Tue,B-Tue-02,6,S0060,296.3,10.99,2905
+B: re-route and re-balance days,Tue,B-Tue-03,1,S0065,232.0,9.41,3251
+B: re-route and re-balance days,Tue,B-Tue-03,2,S0070,232.0,9.41,3251
+B: re-route and re-balance days,Tue,B-Tue-03,3,S0005,232.0,9.41,3251
+B: re-route and re-balance days,Tue,B-Tue-03,4,S0013,232.0,9.41,3251
+B: re-route and re-balance days,Tue,B-Tue-04,1,S0079,150.0,8.13,3049
+B: re-route and re-balance days,Tue,B-Tue-04,2,S0084,150.0,8.13,3049
+B: re-route and re-balance days,Tue,B-Tue-04,3,S0113,150.0,8.13,3049
+B: re-route and re-balance days,Tue,B-Tue-04,4,S0112,150.0,8.13,3049
+B: re-route and re-balance days,Tue,B-Tue-04,5,S0115,150.0,8.13,3049
+B: re-route and re-balance days,Tue,B-Tue-04,6,S0111,150.0,8.13,3049
+B: re-route and re-balance days,Tue,B-Tue-04,7,S0114,150.0,8.13,3049
+B: re-route and re-balance days,Tue,B-Tue-05,1,S0080,107.7,6.26,2861
+B: re-route and re-balance days,Tue,B-Tue-05,2,S0081,107.7,6.26,2861
+B: re-route and re-balance days,Tue,B-Tue-05,3,S0082,107.7,6.26,2861
+B: re-route and re-balance days,Tue,B-Tue-05,4,S0020,107.7,6.26,2861
+B: re-route and re-balance days,Tue,B-Tue-06,1,S0086,264.5,10.27,3395
+B: re-route and re-balance days,Tue,B-Tue-06,2,S0087,264.5,10.27,3395
+B: re-route and re-balance days,Tue,B-Tue-06,3,S0092,264.5,10.27,3395
+B: re-route and re-balance days,Tue,B-Tue-06,4,S0095,264.5,10.27,3395
+B: re-route and re-balance days,Wed,B-Wed-01,1,S0001,281.6,10.64,3134
+B: re-route and re-balance days,Wed,B-Wed-01,2,S0011,281.6,10.64,3134
+B: re-route and re-balance days,Wed,B-Wed-01,3,S0010,281.6,10.64,3134
+B: re-route and re-balance days,Wed,B-Wed-01,4,S0002,281.6,10.64,3134
+B: re-route and re-balance days,Wed,B-Wed-01,5,S0009,281.6,10.64,3134
+B: re-route and re-balance days,Wed,B-Wed-02,1,S0017,89.0,4.85,2376
+B: re-route and re-balance days,Wed,B-Wed-02,2,S0021,89.0,4.85,2376
+B: re-route and re-balance days,Wed,B-Wed-03,1,S0078,95.0,6.19,3078
+B: re-route and re-balance days,Wed,B-Wed-03,2,S0077,95.0,6.19,3078
+B: re-route and re-balance days,Wed,B-Wed-03,3,S0076,95.0,6.19,3078
+B: re-route and re-balance days,Wed,B-Wed-03,4,S0083,95.0,6.19,3078
+B: re-route and re-balance days,Wed,B-Wed-04,1,S0088,301.3,10.56,2610
+B: re-route and re-balance days,Wed,B-Wed-04,2,S0096,301.3,10.56,2610
+B: re-route and re-balance days,Wed,B-Wed-04,3,S0093,301.3,10.56,2610
+B: re-route and re-balance days,Wed,B-Wed-04,4,S0094,301.3,10.56,2610
+B: re-route and re-balance days,Wed,B-Wed-04,5,S0097,301.3,10.56,2610
+B: re-route and re-balance days,Wed,B-Wed-05,1,S0136,173.3,8.07,3223
+B: re-route and re-balance days,Wed,B-Wed-05,2,S0134,173.3,8.07,3223
+B: re-route and re-balance days,Wed,B-Wed-05,3,S0125,173.3,8.07,3223
+B: re-route and re-balance days,Wed,B-Wed-05,4,S0130,173.3,8.07,3223
+B: re-route and re-balance days,Wed,B-Wed-06,1,S0139,285.5,10.76,3162
+B: re-route and re-balance days,Wed,B-Wed-06,2,S0141,285.5,10.76,3162
+B: re-route and re-balance days,Wed,B-Wed-06,3,S0137,285.5,10.76,3162
+B: re-route and re-balance days,Wed,B-Wed-06,4,S0138,285.5,10.76,3162
+B: re-route and re-balance days,Wed,B-Wed-06,5,S0140,285.5,10.76,3162
+B: re-route and re-balance days,Thu,B-Thu-01,1,S0039,105.0,5.77,2441
+B: re-route and re-balance days,Thu,B-Thu-01,2,S0041,105.0,5.77,2441
+B: re-route and re-balance days,Thu,B-Thu-01,3,S0038,105.0,5.77,2441
+B: re-route and re-balance days,Thu,B-Thu-01,4,S0046,105.0,5.77,2441
+B: re-route and re-balance days,Thu,B-Thu-02,1,S0043,156.9,8.12,3385
+B: re-route and re-balance days,Thu,B-Thu-02,2,S0102,156.9,8.12,3385
+B: re-route and re-balance days,Thu,B-Thu-02,3,S0108,156.9,8.12,3385
+B: re-route and re-balance days,Thu,B-Thu-02,4,S0103,156.9,8.12,3385
+B: re-route and re-balance days,Thu,B-Thu-02,5,S0109,156.9,8.12,3385
+B: re-route and re-balance days,Thu,B-Thu-03,1,S0055,261.9,9.81,3240
+B: re-route and re-balance days,Thu,B-Thu-03,2,S0059,261.9,9.81,3240
+B: re-route and re-balance days,Thu,B-Thu-03,3,S0063,261.9,9.81,3240
+B: re-route and re-balance days,Thu,B-Thu-04,1,S0064,200.6,8.87,3164
+B: re-route and re-balance days,Thu,B-Thu-04,2,S0067,200.6,8.87,3164
+B: re-route and re-balance days,Thu,B-Thu-04,3,S0074,200.6,8.87,3164
+B: re-route and re-balance days,Thu,B-Thu-04,4,S0129,200.6,8.87,3164
+B: re-route and re-balance days,Thu,B-Thu-04,5,S0135,200.6,8.87,3164
+B: re-route and re-balance days,Thu,B-Thu-05,1,S0116,251.2,10.02,3185
+B: re-route and re-balance days,Thu,B-Thu-05,2,S0118,251.2,10.02,3185
+B: re-route and re-balance days,Thu,B-Thu-05,3,S0120,251.2,10.02,3185
+B: re-route and re-balance days,Thu,B-Thu-05,4,S0119,251.2,10.02,3185
+B: re-route and re-balance days,Thu,B-Thu-05,5,S0117,251.2,10.02,3185
+B: re-route and re-balance days,Fri,B-Fri-01,1,S0004,259.8,10.61,3339
+B: re-route and re-balance days,Fri,B-Fri-01,2,S0006,259.8,10.61,3339
+B: re-route and re-balance days,Fri,B-Fri-01,3,S0007,259.8,10.61,3339
+B: re-route and re-balance days,Fri,B-Fri-01,4,S0003,259.8,10.61,3339
+B: re-route and re-balance days,Fri,B-Fri-01,5,S0008,259.8,10.61,3339
+B: re-route and re-balance days,Fri,B-Fri-01,6,S0012,259.8,10.61,3339
+B: re-route and re-balance days,Fri,B-Fri-02,1,S0016,175.7,8.54,3387
+B: re-route and re-balance days,Fri,B-Fri-02,2,S0029,175.7,8.54,3387
+B: re-route and re-balance days,Fri,B-Fri-02,3,S0022,175.7,8.54,3387
+B: re-route and re-balance days,Fri,B-Fri-02,4,S0025,175.7,8.54,3387
+B: re-route and re-balance days,Fri,B-Fri-02,5,S0028,175.7,8.54,3387
+B: re-route and re-balance days,Fri,B-Fri-03,1,S0047,120.5,6.38,2702
+B: re-route and re-balance days,Fri,B-Fri-03,2,S0054,120.5,6.38,2702
+B: re-route and re-balance days,Fri,B-Fri-03,3,S0049,120.5,6.38,2702
+B: re-route and re-balance days,Fri,B-Fri-03,4,S0051,120.5,6.38,2702
+B: re-route and re-balance days,Fri,B-Fri-04,1,S0050,125.9,6.99,3190
+B: re-route and re-balance days,Fri,B-Fri-04,2,S0053,125.9,6.99,3190
+B: re-route and re-balance days,Fri,B-Fri-04,3,S0052,125.9,6.99,3190
+B: re-route and re-balance days,Fri,B-Fri-04,4,S0048,125.9,6.99,3190
+B: re-route and re-balance days,Fri,B-Fri-05,1,S0098,272.2,10.68,3128
+B: re-route and re-balance days,Fri,B-Fri-05,2,S0090,272.2,10.68,3128
+B: re-route and re-balance days,Fri,B-Fri-05,3,S0089,272.2,10.68,3128
+B: re-route and re-balance days,Fri,B-Fri-05,4,S0085,272.2,10.68,3128
+B: re-route and re-balance days,Fri,B-Fri-05,5,S0091,272.2,10.68,3128
+B: re-route and re-balance days,Fri,B-Fri-05,6,S0099,272.2,10.68,3128
+B: re-route and re-balance days,Fri,B-Fri-06,1,S0133,147.8,6.79,2255
+B: re-route and re-balance days,Fri,B-Fri-06,2,S0124,147.8,6.79,2255
+B: re-route and re-balance days,Fri,B-Fri-06,3,S0126,147.8,6.79,2255
+B: re-route and re-balance days,Fri,B-Fri-06,4,S0128,147.8,6.79,2255
+B: re-route and re-balance days,Fri,B-Fri-06,5,S0132,147.8,6.79,2255

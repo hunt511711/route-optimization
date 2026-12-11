@@ -1,0 +1,4 @@
+plan,routes_per_week,tractors_needed,miles_per_week,driver_hours_per_week,cost_per_week,stops_per_route,avg_trailer_fill,stores_changing_day
+Current,35,9,9545,336.0,34794,4.03,0.745,0
+"A: re-route, keep days",35,9,8350,309.4,31380,4.03,0.745,0
+B: re-route and re-balance days,29,6,5561,247.5,22847,4.86,0.899,83
